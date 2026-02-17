@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_pink_bg">#FDEEF4</color>
+    <color name="soft_pink">#F8C8DC</color>
+    <color name="button_pink">#E91E63</color>
+    <color name="text_dark">#333333</color>
+    <color name="heading_pink">#C2185B</color>   <!-- Dark elegant pink -->
+    <color name="field_text_dark">#444444</color>
+    <color name="maroon_dark">#800000</color>      <!-- Main maroon -->
+    <color name="maroon_soft">#5C1A1B</color>      <!-- Slightly softer maroon -->
+    <color name="hint_light">#9E9E9E</color>
+    <color name="dark_pink">#8B2C5C</color>
+    <!-- Main heading -->
+    <color name="rose_maroon_soft">#B76E8A</color> <!-- Field text -->
+    <color name="rose_hint">#C48FA3</color>        <!-- Soft hint -->
+    <color name="rose_maroon">#A64D79</color>        <!-- Heading -->
+    <color name="rose_maroon_line">#A64D79</color>   <!-- Underline -->
+    <color name="text_dark_strong">#2B2B2B</color>   <!-- Dark field text -->
+    <color name="hint_soft">#9E9E9E</color>          <!-- Hint color -->
+
+
+</resources>

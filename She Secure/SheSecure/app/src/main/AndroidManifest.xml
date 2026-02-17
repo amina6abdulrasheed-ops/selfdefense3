@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SheSecure">
+
+        <!-- LAUNCHER ACTIVITY -->
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- DASHBOARD -->
+        <activity android:name=".DashboardActivity" />
+
+        <!-- FEATURE ACTIVITIES -->
+        <activity android:name=".SosActivity" />
+        <activity android:name=".ChatbotActivity" />
+        <activity android:name=".RouteActivity" />
+        <activity android:name=".DefenseActivity" />
+        <activity android:name=".ProfileActivity" />
+
+        <!-- AUTHENTICATION -->
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+        <activity android:name=".OtpActivity" />
+        <activity android:name=".SignUpActivity" />
+        <activity android:name=".MainActivity" />
+
+    </application>
+
+</manifest>

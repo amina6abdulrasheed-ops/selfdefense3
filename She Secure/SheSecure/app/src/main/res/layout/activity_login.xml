@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@drawable/bg_login_gradient">
+
+    <!-- LOGO -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/logo"
+        android:layout_marginBottom="40dp"
+        android:contentDescription="App Logo" />
+
+    <!-- USERNAME -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="none"
+        app:hintTextColor="#8B2C5C"
+        android:layout_marginBottom="25dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Username"
+            android:textColor="#8B2C5C"
+            android:textColorHint="#8B2C5C"
+            android:backgroundTint="#5A1235" />   <!-- DARK UNDERLINE -->
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- PASSWORD -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        app:boxBackgroundMode="none"
+        app:endIconMode="password_toggle"
+        app:hintTextColor="#8B2C5C"
+        android:layout_marginBottom="35dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:textColor="#8B2C5C"
+            android:textColorHint="#8B2C5C"
+            android:backgroundTint="#5A1235" />   <!-- DARK UNDERLINE -->
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- LOGIN BUTTON -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:text="Login"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:backgroundTint="#8B2C5C"
+        android:layout_marginBottom="20dp" />
+
+    <!-- FORGOT PASSWORD -->
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Forgot Password?"
+        android:textColor="#D32F2F"
+        android:layout_marginBottom="10dp"
+        android:clickable="true" />
+
+    <!-- CREATE ACCOUNT -->
+    <TextView
+        android:id="@+id/tvSignUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New User? Sign Up"
+        android:textColor="#1976D2"
+        android:clickable="true" />
+
+</LinearLayout>

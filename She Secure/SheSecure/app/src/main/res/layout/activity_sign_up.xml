@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E6C1C8"
+    android:gravity="center_horizontal"
+    android:paddingStart="32dp"
+    android:paddingEnd="32dp">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@drawable/logo"
+        android:layout_marginTop="90dp"
+        android:layout_marginBottom="50dp"
+        android:scaleType="centerInside" />
+
+    <!-- Username -->
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:textColor="#8B2C5C"
+        android:textColorHint="#8B2C5C"
+        android:backgroundTint="#8B2C5C"
+        android:layout_marginBottom="25dp"
+        android:textSize="15sp"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:textColor="#8B2C5C"
+        android:textColorHint="#8B2C5C"
+        android:backgroundTint="#8B2C5C"
+        android:layout_marginBottom="25dp"
+        android:textSize="15sp"/>
+
+    <!-- Phone -->
+    <EditText
+        android:id="@+id/etPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:textColor="#8B2C5C"
+        android:textColorHint="#8B2C5C"
+        android:backgroundTint="#8B2C5C"
+        android:layout_marginBottom="25dp"
+        android:textSize="15sp"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:textColor="#8B2C5C"
+        android:textColorHint="#8B2C5C"
+        android:backgroundTint="#8B2C5C"
+        android:layout_marginBottom="50dp"
+        android:textSize="15sp"/>
+
+    <!-- SIGN UP BUTTON -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSignUp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Sign Up"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        app:backgroundTint="#8B2C5C"
+        app:cornerRadius="30dp"/>
+
+</LinearLayout>
